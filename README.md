@@ -1,4 +1,15 @@
-## Hi there 👋
+# Hi, I'm Tulsi 👋
+
+Cybersecurity intern at SkillMe, learning Python and security basics.
+
+## Featured Project
+**[PassGuard](https://github.com/tulsi-mandal/PassGuard)**: a password strength checker that catches common and predictable passwords.
+
+## Skills
+Python · Git and GitHub
+
+## Currently Learning
+Password security and safe breach checking
 
 <!--
 **tulsi-mandal/tulsi-mandal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
